@@ -1,0 +1,5 @@
+prix_ht = input("prix ht ? ")
+prix_ht = float(prix_ht)
+tva = (prix_ht*0.20)
+print("tva:", tva )
+print("ttc:", prix_ht + tva )
